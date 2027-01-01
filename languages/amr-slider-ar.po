@@ -1,0 +1,331 @@
+# Copyright (C) 2026 Amr Ali
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Amr - Slider 0.1.0\n"
+"Last-Translator: Amr Ali\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-05 12:00+0000\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"X-Domain: amr-slider\n"
+
+
+#. Plugin Name of the plugin
+#: amr-slider.php
+msgid "Amr - Slider"
+msgstr "Amr - سلايدر"
+
+#. Description of the plugin
+#: amr-slider.php
+msgid "A lightweight, performance-oriented image slider. Add slides as desktop/mobile image pairs and display them as a Gutenberg block or a shortcode."
+msgstr "سلايدر صور خفيف وسريع. أضف السلايدات كأزواج صور للديسكتوب والموبايل،"
+" واعرضها كبلوك جوتنبرج أو شورت كود."
+
+#. Author of the plugin
+#: amr-slider.php
+msgid "Amr Ali"
+msgstr "عمرو علي"
+
+#: includes/class-amr-slider-admin.php:41
+msgid "Slide images"
+msgstr "صور السلايد"
+
+#: includes/class-amr-slider-admin.php:89
+msgid "Select slide image"
+msgstr "اختار صورة السلايد"
+
+#: includes/class-amr-slider-admin.php:90
+msgid "Use this image"
+msgstr "استخدم الصورة دي"
+
+#: includes/class-amr-slider-admin.php:108
+msgid "Each slide shows one image on desktop and, optionally, a different (cropped) image on mobile."
+msgstr "كل سلايد بيعرض صورة واحدة على الديسكتوب، واختيارياً صورة تانية"
+" (مقصوصة) على الموبايل."
+
+#: includes/class-amr-slider-admin.php:117
+msgid "Desktop image"
+msgstr "صورة الديسكتوب"
+
+#: includes/class-amr-slider-admin.php:118
+msgid "Recommended: wide banner, e.g. 1920×720."
+msgstr "المفضل: بانر عريض، مثلاً 1920×720."
+
+#: includes/class-amr-slider-admin.php:127
+msgid "Mobile image (optional)"
+msgstr "صورة الموبايل (اختياري)"
+
+#: includes/class-amr-slider-admin.php:128
+msgid "Shown on screens up to 767px. Falls back to the desktop image."
+msgstr "بتظهر على الشاشات لحد 767px. ولو مش موجودة، بيتم استخدام صورة"
+" الديسكتوب."
+
+#: includes/class-amr-slider-admin.php:137
+msgid "Image fit"
+msgstr "طريقة ملء الصورة"
+
+#: includes/class-amr-slider-admin.php:139
+msgid "Default (cover)"
+msgstr "الافتراضي (تغطية)"
+
+#: includes/class-amr-slider-admin.php:140
+msgid "Cover — crop to fill the slide"
+msgstr "تغطية — بتقص الصورة عشان تملأ السلايد"
+
+#: includes/class-amr-slider-admin.php:141
+msgid "Contain — show the whole image"
+msgstr "احتواء — بتعرض الصورة كاملة"
+
+#: includes/class-amr-slider-admin.php:143
+msgid "Cover crops the image to the slider height. Contain shows the whole image and pads the empty area."
+msgstr "التغطية بتقص الصورة على ارتفاع السلايدر. الاحتواء بيعرض الصورة كاملة"
+" وبيملي الفاضي."
+
+#: includes/class-amr-slider-admin.php:147
+msgid "Link (optional)"
+msgstr "لينك (اختياري)"
+
+#: includes/class-amr-slider-admin.php:153
+msgid "Open link in a new tab"
+msgstr "افتح اللينك في تاب جديد"
+
+#: includes/class-amr-slider-admin.php:184
+msgid "No image selected"
+msgstr "مفيش صورة مختارة"
+
+#: includes/class-amr-slider-admin.php:193
+msgid "Select image"
+msgstr "اختار صورة"
+
+#: includes/class-amr-slider-admin.php:194
+msgid "Remove"
+msgstr "حذف"
+
+#: includes/class-amr-slider-admin.php:284
+msgid "Desktop"
+msgstr "ديسكتوب"
+
+#: includes/class-amr-slider-admin.php:285
+msgid "Mobile"
+msgstr "موبايل"
+
+#: includes/class-amr-slider-cpt.php:49
+msgid "Slides"
+msgstr "السلايدات"
+
+#: includes/class-amr-slider-cpt.php:50
+msgid "Slide"
+msgstr "سلايد"
+
+#: includes/class-amr-slider-cpt.php:51
+msgid "Add Slide"
+msgstr "أضف سلايد"
+
+#: includes/class-amr-slider-cpt.php:52
+msgid "Add New Slide"
+msgstr "أضف سلايد جديد"
+
+#: includes/class-amr-slider-cpt.php:53
+msgid "Edit Slide"
+msgstr "عدّل السلايد"
+
+#: includes/class-amr-slider-cpt.php:54
+msgid "New Slide"
+msgstr "سلايد جديد"
+
+#: includes/class-amr-slider-cpt.php:55
+msgid "View Slide"
+msgstr "اعرض السلايد"
+
+#: includes/class-amr-slider-cpt.php:56
+msgid "Search Slides"
+msgstr "ابحث في السلايدات"
+
+#: includes/class-amr-slider-cpt.php:57
+msgid "No slides found."
+msgstr "مفيش سلايدات."
+
+#: includes/class-amr-slider-cpt.php:58
+msgid "No slides found in Trash."
+msgstr "مفيش سلايدات في السلة."
+
+#: includes/class-amr-slider-cpt.php:59
+msgid "All Slides"
+msgstr "كل السلايدات"
+
+#: includes/class-amr-slider-cpt.php:60
+#: includes/class-amr-slider-cpt.php:86
+#: blocks/slider/index.js:60
+msgid "Slider"
+msgstr "سلايدر"
+
+#: includes/class-amr-slider-cpt.php:85
+#: includes/class-amr-slider-cpt.php:93
+msgid "Sliders"
+msgstr "السلايدرات"
+
+#: includes/class-amr-slider-cpt.php:87
+msgid "Search Sliders"
+msgstr "ابحث في السلايدرات"
+
+#: includes/class-amr-slider-cpt.php:88
+msgid "All Sliders"
+msgstr "كل السلايدرات"
+
+#: includes/class-amr-slider-cpt.php:89
+msgid "Edit Slider"
+msgstr "عدّل السلايدر"
+
+#: includes/class-amr-slider-cpt.php:90
+msgid "Update Slider"
+msgstr "حدّث السلايدر"
+
+#: includes/class-amr-slider-cpt.php:91
+msgid "Add New Slider"
+msgstr "أضف سلايدر جديد"
+
+#: includes/class-amr-slider-cpt.php:92
+msgid "New Slider Name"
+msgstr "اسم سلايدر جديد"
+
+#: includes/class-amr-slider-cpt.php:94
+msgid "&larr; Back to Sliders"
+msgstr "&larr; ارجع للسلايدرات"
+
+#: includes/class-amr-slider-render.php:120
+msgid "Image slider"
+msgstr "سلايدر صور"
+
+#: includes/class-amr-slider-render.php:140
+msgid "Previous slide"
+msgstr "السلايد اللي فات"
+
+#: includes/class-amr-slider-render.php:143
+msgid "Next slide"
+msgstr "السلايد اللي بعده"
+
+#: includes/class-amr-slider-render.php:149
+#: includes/class-amr-slider.php:116
+msgid "Pause slideshow"
+msgstr "وقّف العرض"
+
+#: includes/class-amr-slider-render.php:149
+#: includes/class-amr-slider.php:117
+msgid "Play slideshow"
+msgstr "شغّل العرض"
+
+#: includes/class-amr-slider-render.php:156
+msgid "Choose slide"
+msgstr "اختار سلايد"
+
+#. translators: %d: slide number.
+#: includes/class-amr-slider-render.php:164
+msgid "Go to slide %d"
+msgstr "روح للسلايد %d"
+
+#. translators: 1: slide number, 2: total slides.
+#: includes/class-amr-slider-render.php:246
+msgid "%1$d of %2$d"
+msgstr "%1$d من %2$d"
+
+#. translators: 1: current slide number, 2: total number of slides.
+#: includes/class-amr-slider.php:115
+msgid "Slide %1$d of %2$d"
+msgstr "السلايد %1$d من %2$d"
+
+#: blocks/slider/index.js:48
+msgid "All slides"
+msgstr "كل السلايدات"
+
+#: blocks/slider/index.js:62
+msgid "Slider group"
+msgstr "مجموعة السلايدر"
+
+#: blocks/slider/index.js:69
+msgid "Loading sliders…"
+msgstr "بيتم تحميل السلايدرات…"
+
+#: blocks/slider/index.js:73
+msgid "No slider groups yet. Create one under Slider → Sliders, then add slides."
+msgstr "لسه مفيش مجموعات سلايدر. اعمل واحدة من سلايدر → السلايدرات، وبعدين"
+" أضف سلايدات."
+
+#: blocks/slider/index.js:78
+msgid "Behaviour"
+msgstr "السلوك"
+
+#: blocks/slider/index.js:80
+msgid "Show arrows"
+msgstr "اعرض الأسهم"
+
+#: blocks/slider/index.js:87
+msgid "Show dots"
+msgstr "اعرض النقط"
+
+#: blocks/slider/index.js:94
+msgid "Loop"
+msgstr "تكرار لانهائي"
+
+#: blocks/slider/index.js:101
+msgid "Autoplay"
+msgstr "تشغيل تلقائي"
+
+#: blocks/slider/index.js:108
+msgid "Show play/pause button"
+msgstr "اعرض زرار التشغيل/الإيقاف"
+
+#: blocks/slider/index.js:110
+msgid "Lets visitors start or stop the slideshow. Hidden when there is only one slide."
+msgstr "بيسمح للزوار يشغّلوا أو يوقّفوا العرض. مخفي لو فيه سلايد واحد بس."
+
+#: blocks/slider/index.js:116
+msgid "Autoplay interval (ms)"
+msgstr "فترة التشغيل التلقائي (ملي ثانية)"
+
+#: blocks/slider/index.js:132
+msgid "Image Slider"
+msgstr "سلايدر صور"
+
+#: blocks/slider/index.js:133
+msgid "Choose a slider group in the block sidebar, or show all slides."
+msgstr "اختار مجموعة سلايدر من الشريط الجانبي للبلوك، أو اعرض كل السلايدات."
+
+#: blocks/slider/block.json
+msgctxt "block title"
+msgid "Image Slider"
+msgstr "سلايدر صور"
+
+#: blocks/slider/block.json
+msgctxt "block description"
+msgid "Full-width image slider. Slides are managed under Slider → Slides, grouped by Slider. Height follows the image dimensions."
+msgstr "سلايدر صور بعرض كامل. السلايدات بتتدار من سلايدر → السلايدات،"
+" ومتجمعة حسب السلايدر. الارتفاع بيتبع أبعاد الصورة."
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr "سلايدر"
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "carousel"
+msgstr "كاروسيل"
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr "بانر"
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "images"
+msgstr "صور"
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr "هيرو"

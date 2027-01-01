@@ -1,0 +1,16 @@
+/**
+ * Editor-only styles.
+ */
+.amr-slider-editor {
+	min-height: 40px;
+}
+
+.amr-slider-editor .components-placeholder {
+	min-height: 180px;
+}
+
+.amr-slider-editor .amr-slider__arrow,
+.amr-slider-editor .amr-slider__dot,
+.amr-slider-editor .amr-slider__toggle {
+	pointer-events: none;
+}

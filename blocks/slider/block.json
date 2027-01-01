@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "amr/slider",
+	"title": "Image Slider",
+	"category": "media",
+	"icon": "images-alt2",
+	"description": "Full-width image slider. Slides are managed under Slider → Slides, grouped by Slider. Height follows the image dimensions.",
+	"keywords": [ "slider", "carousel", "banner", "images", "hero" ],
+	"textdomain": "amr-slider",
+	"supports": {
+		"html": false,
+		"align": false,
+		"customClassName": false
+	},
+	"attributes": {
+		"sliderId": { "type": "number", "default": 0 },
+		"arrows": { "type": "boolean", "default": true },
+		"dots": { "type": "boolean", "default": true },
+		"autoplay": { "type": "boolean", "default": false },
+		"pause": { "type": "boolean", "default": true },
+		"interval": { "type": "number", "default": 5000 },
+		"loop": { "type": "boolean", "default": true }
+	},
+	"style": "amr-slider",
+	"viewScript": "amr-slider",
+	"editorStyle": "file:./editor.css"
+}

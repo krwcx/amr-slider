@@ -1,0 +1,325 @@
+# Copyright (C) 2026 Amr Ali
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Amr - Slider 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/amr-slider\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-05T06:30:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: amr-slider\n"
+
+#. Plugin Name of the plugin
+#: amr-slider.php
+msgid "Amr - Slider"
+msgstr ""
+
+#. Description of the plugin
+#: amr-slider.php
+msgid "A lightweight, performance-oriented image slider. Add slides as desktop/mobile image pairs and display them as a Gutenberg block or a shortcode."
+msgstr ""
+
+#. Author of the plugin
+#: amr-slider.php
+msgid "Amr Ali"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:41
+msgid "Slide images"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:89
+msgid "Select slide image"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:90
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:108
+msgid "Each slide shows one image on desktop and, optionally, a different (cropped) image on mobile."
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:117
+msgid "Desktop image"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:118
+msgid "Recommended: wide banner, e.g. 1920×720."
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:127
+msgid "Mobile image (optional)"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:128
+msgid "Shown on screens up to 767px. Falls back to the desktop image."
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:137
+msgid "Image fit"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:139
+msgid "Default (cover)"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:140
+msgid "Cover — crop to fill the slide"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:141
+msgid "Contain — show the whole image"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:143
+msgid "Cover crops the image to the slider height. Contain shows the whole image and pads the empty area."
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:147
+msgid "Link (optional)"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:153
+msgid "Open link in a new tab"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:184
+msgid "No image selected"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:193
+msgid "Select image"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:194
+msgid "Remove"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:284
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-amr-slider-admin.php:285
+msgid "Mobile"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:49
+msgid "Slides"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:50
+msgid "Slide"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:51
+msgid "Add Slide"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:52
+msgid "Add New Slide"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:53
+msgid "Edit Slide"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:54
+msgid "New Slide"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:55
+msgid "View Slide"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:56
+msgid "Search Slides"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:57
+msgid "No slides found."
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:58
+msgid "No slides found in Trash."
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:59
+msgid "All Slides"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:60
+#: includes/class-amr-slider-cpt.php:86
+#: blocks/slider/index.js:60
+msgid "Slider"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:85
+#: includes/class-amr-slider-cpt.php:93
+msgid "Sliders"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:87
+msgid "Search Sliders"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:88
+msgid "All Sliders"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:89
+msgid "Edit Slider"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:90
+msgid "Update Slider"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:91
+msgid "Add New Slider"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:92
+msgid "New Slider Name"
+msgstr ""
+
+#: includes/class-amr-slider-cpt.php:94
+msgid "&larr; Back to Sliders"
+msgstr ""
+
+#: includes/class-amr-slider-render.php:120
+msgid "Image slider"
+msgstr ""
+
+#: includes/class-amr-slider-render.php:140
+msgid "Previous slide"
+msgstr ""
+
+#: includes/class-amr-slider-render.php:143
+msgid "Next slide"
+msgstr ""
+
+#: includes/class-amr-slider-render.php:149
+#: includes/class-amr-slider.php:116
+msgid "Pause slideshow"
+msgstr ""
+
+#: includes/class-amr-slider-render.php:149
+#: includes/class-amr-slider.php:117
+msgid "Play slideshow"
+msgstr ""
+
+#: includes/class-amr-slider-render.php:156
+msgid "Choose slide"
+msgstr ""
+
+#. translators: %d: slide number.
+#: includes/class-amr-slider-render.php:164
+msgid "Go to slide %d"
+msgstr ""
+
+#. translators: 1: slide number, 2: total slides.
+#: includes/class-amr-slider-render.php:246
+msgid "%1$d of %2$d"
+msgstr ""
+
+#. translators: 1: current slide number, 2: total number of slides.
+#: includes/class-amr-slider.php:115
+msgid "Slide %1$d of %2$d"
+msgstr ""
+
+#: blocks/slider/index.js:48
+msgid "All slides"
+msgstr ""
+
+#: blocks/slider/index.js:62
+msgid "Slider group"
+msgstr ""
+
+#: blocks/slider/index.js:69
+msgid "Loading sliders…"
+msgstr ""
+
+#: blocks/slider/index.js:73
+msgid "No slider groups yet. Create one under Slider → Sliders, then add slides."
+msgstr ""
+
+#: blocks/slider/index.js:78
+msgid "Behaviour"
+msgstr ""
+
+#: blocks/slider/index.js:80
+msgid "Show arrows"
+msgstr ""
+
+#: blocks/slider/index.js:87
+msgid "Show dots"
+msgstr ""
+
+#: blocks/slider/index.js:94
+msgid "Loop"
+msgstr ""
+
+#: blocks/slider/index.js:101
+msgid "Autoplay"
+msgstr ""
+
+#: blocks/slider/index.js:108
+msgid "Show play/pause button"
+msgstr ""
+
+#: blocks/slider/index.js:110
+msgid "Lets visitors start or stop the slideshow. Hidden when there is only one slide."
+msgstr ""
+
+#: blocks/slider/index.js:116
+msgid "Autoplay interval (ms)"
+msgstr ""
+
+#: blocks/slider/index.js:132
+msgid "Image Slider"
+msgstr ""
+
+#: blocks/slider/index.js:133
+msgid "Choose a slider group in the block sidebar, or show all slides."
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block title"
+msgid "Image Slider"
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block description"
+msgid "Full-width image slider. Slides are managed under Slider → Slides, grouped by Slider. Height follows the image dimensions."
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "slider"
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "carousel"
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "images"
+msgstr ""
+
+#: blocks/slider/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr ""
